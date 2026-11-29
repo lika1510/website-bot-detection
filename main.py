@@ -19,7 +19,7 @@ from analytics import generate_analytics
 def run_pipeline():
 
     print("\n===================================")
-    print(" AI-POWERED WEBSITE BOT DETECTION")
+    print("WEBSITE TRAFFIC & BOT DETECTION")
     print("===================================")
 
     try:
