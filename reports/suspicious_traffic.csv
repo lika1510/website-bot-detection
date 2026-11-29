@@ -1,0 +1,9 @@
+timestamp,ip_address,user_agent,request_path,request_count,detection_reason
+2026-11-29 10:00:45,45.33.32.1,curl/7.68.0,/admin,5,High request frequency
+2026-11-29 10:00:46,45.33.32.1,curl/7.68.0,/admin,5,High request frequency
+2026-11-29 10:00:47,45.33.32.1,curl/7.68.0,/admin,5,High request frequency
+2026-11-29 10:00:48,45.33.32.1,curl/7.68.0,/admin,5,High request frequency
+2026-11-29 10:00:49,45.33.32.1,curl/7.68.0,/admin,5,High request frequency
+2026-11-29 10:00:50,103.21.244.1,python-requests/2.31.0,/login,3,Automation tool detected
+2026-11-29 10:00:51,103.21.244.1,python-requests/2.31.0,/login,3,Automation tool detected
+2026-11-29 10:00:52,103.21.244.1,python-requests/2.31.0,/login,3,Automation tool detected

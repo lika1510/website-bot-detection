@@ -1,0 +1,4 @@
+traffic_type,total_requests,percentage
+Human,11,44.0
+Suspicious,8,32.0
+Bot,6,24.0
