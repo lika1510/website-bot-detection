@@ -99,7 +99,7 @@ The SQLite database is generated automatically when the pipeline runs and is exc
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/website-bot-detection.git
+git clone https://github.com/lika1510/website-bot-detection.git
 
 cd website-bot-detection
 ```
